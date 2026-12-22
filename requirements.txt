@@ -1,5 +1,7 @@
 numpy==1.26.4
 pandas==2.2.3
+scikit-learn==1.5.2umpy==1.26.4
+pandas==2.2.3
 scikit-learn==1.5.2
 matplotlib==3.11.2
 matplotlib-inline==0.2.2
